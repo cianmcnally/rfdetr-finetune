@@ -1,0 +1,25 @@
+# datasets / archives uploaded to Colab
+*.zip
+dataset_coco*/
+/content/
+
+# model checkpoints & training output
+*.pt
+*.pth
+*.onnx
+checkpoints/
+output/
+runs/
+
+# credentials — never commit
+*.json
+service_account*.json
+!nbstripout-config.json
+
+# python / notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
