@@ -1,0 +1,9 @@
+rfdetr[logger,train,onnx]>=1.4.0
+supervision
+torch
+Pillow
+pandas
+tqdm
+gspread
+gspread-dataframe
+google-auth
